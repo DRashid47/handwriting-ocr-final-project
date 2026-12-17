@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Jupyter and local tool state
+.ipynb_checkpoints/
+.ipython/
+.matplotlib/
+
+# Hugging Face model downloads
+.hf_cache/
+
+# Large training checkpoints; keep the small CSV result files in outputs/
+handwriting_project/outputs/trocr_small_finetuned/
+handwriting_project/outputs/trocr_small_finetuned_best/
+
+# Common training artifacts if generated outside the checkpoint folders
+checkpoint-*/
+*.safetensors
+optimizer.pt
+scheduler.pt
+rng_state.pth
+training_args.bin
+
+# Logs and temporary files
+*.log
+*.tmp
